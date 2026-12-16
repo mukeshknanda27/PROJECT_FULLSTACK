@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="icons/medicon.png"> 
+    <title>RescueHub-Emergency Assistance</title>
+
+    <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: white;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ec1022;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #101010;
+    font-size: 16px;
+    font-weight: 500 bold;
+}
+
+nav a:hover {
+    color: #ff4150;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #fff5f5;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #e63946;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background-color: #c1121f;
+}
+
+
+.services {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.services h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.service-subtitle {
+    color: #e63946;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: white;
+    width: 300px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.service-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.service-btn {
+    display: inline-block;
+    background-color: #e63946;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.service-btn:hover {
+    background-color: #c1121f;
+}
+
+.status {
+    display: block;
+    color: #e63946;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+  </style>
+</head>
+<body>   
+<header>
+    <div class="logo">
+        RescueHub
+    </div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Emergency Services</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+
+        <h1>Emergency Assistance</h1>
+
+        <p>
+            Stay calm. Get the right help at the right time.
+        </p>
+
+        <a href="#services" class="hero-btn">
+            Get Emergency Help
+        </a>
+
+    </section>
+</main>
+
+<section class="services" id="services">
+
+    <h2>Emergency Services</h2>
+    <p class="service-subtitle">24/7</p>
+
+    <div class="service-container">
+
+        
+        <div class="service-card">
+            <div class="service-icon">🚑</div>
+            <h3>Ambulance</h3>
+            <p>Get immediate medical transportation.</p>
+            <a href="tel:108" class="service-btn">
+                Call Ambulance
+            </a>
+            <span class="status">URGENT</span>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🚓</div>
+            <h3>Police</h3>
+            <p>Contact the police for immediate safety and security assistance.</p>
+            <a href="tel:100" class="service-btn">
+                Contact Police
+            </a>
+            <span class="status">AVAILABLE</span>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🚒</div>
+            <h3>Fire Service</h3>
+            <p>Get quick assistance during fire and rescue emergencies.</p>
+            <a href="tel:101" class="service-btn">
+                Call Fire Service
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+</body>
+</html>
