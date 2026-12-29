@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function Delete()
+        {
+            console.warn("Delete Button Clicked");
+            result=confirm("Record will be deleted\n are you sure ? ");
+            if(result===true)
+            {
+             console.error("Delete Confirm with ok click")
+
+             document.write("<h1 style='color:red'>Deleted</h1><p>Record deleted successfully..</p><a href='./home.html'>Back</a>");
+            }
+          else{
+            alert("Canceled");
+              }
+        }
+    </script>
+</head>
+<body>
+    <button onclick="Delete()">Delete</button>
+</body>
+</html>
